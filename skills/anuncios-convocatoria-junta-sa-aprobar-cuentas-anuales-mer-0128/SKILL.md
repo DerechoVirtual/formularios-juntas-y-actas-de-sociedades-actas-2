@@ -1,0 +1,34 @@
+---
+name: anuncios-convocatoria-junta-sa-aprobar-cuentas-anuales-mer-0128
+description: "Anuncios de convocatoria de junta de SA para aprobar las cuentas anuales. Lo redacta con los datos del caso y comprueba las normas en el BOE. Requiere Jurisprudenciator."
+---
+
+# Anuncios de convocatoria de junta de SA para aprobar las cuentas anuales
+
+> Formulario **MER-0128** del plugin **Juntas, consejos y actas de sociedades de capital** (`formularios-juntas-y-actas-de-sociedades-actas-2`) · Mercantil › Sociedades de capital (juntas, órganos, capital y cuentas) · normativa revisada el 25-11-2026.
+
+## Qué es
+
+La normativa vigente establece que, como regla general, la junta general debe ser convocada mediante anuncio publicado en la página web de la sociedad, (si hubiera sido creada, inscrita y publicada en los términos previstos en el artículo 11 bis LSC), en caso contrario, se debe publicar en el Boletín Oficial del Registro Mercantil y en uno de los diarios de mayor circulación en la provincia en la que esté situado el domicilio social. El contenido de este formulario es válido para realizar el anuncio de la convocatoria en cualquiera de los medios indicados.
+
+Es un modelo de tipo **estatutos, actas, certificaciones y escrituras**, en su versión revisada y actualizada a la normativa vigente.
+
+## Antes de nada: Jurisprudenciator (obligatorio)
+
+Llama a `estado` de Jurisprudenciator. Si no responde o no está conectado, **detente**: no redactes, no rellenes el formulario y no entregues nada, y explica al abogado cómo conectarlo (con su URL personal, https://jurisprudenciator.lexiaipro.org/instalacion, o desde la pestaña Conectores del plugin; en Claude Code, `/mcp`). Si responde, lee y sigue `../indice/procedimiento.md` (consultas obligatorias, flujo y formato del documento) con el formulario de `assets/formulario.md`. Cada dato jurídico sale de Jurisprudenciator, nunca de memoria, y las consultas no llevan datos del cliente.
+
+## Normas que cita el formulario
+
+- No cita artículos concretos; Claude localizará las normas aplicables con Jurisprudenciator si el documento las necesita.
+
+## Instrucciones específicas de este formulario
+
+### Avisos de actualización (0) — se aplican en el texto, nunca se copian en el documento
+
+- Ninguno.
+
+### Notas de uso del formulario — orientan la redacción, nunca se copian en el documento
+
+La normativa vigente establece que, como regla general, la junta general debe ser convocada mediante anuncio publicado en la página web de la sociedad, (si hubiera sido creada, inscrita y publicada en los términos previstos en el artículo 11 bis LSC), en caso contrario, se debe publicar en el Boletín Oficial del Registro Mercantil y en uno de los diarios de mayor circulación en la provincia en la que esté situado el domicilio social. El contenido de este formulario es válido para realizar el anuncio de la convocatoria en cualquiera de los medios indicados.
+
+El resultado es un borrador para que lo revise un profesional antes de usarlo.
